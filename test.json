@@ -1,0 +1,23 @@
+{
+    "uno":94,
+    "name": null,
+    "color": null,
+    "111": 78,
+    "penis": "big",
+    "array": [
+        123,
+        132,
+        122
+    ],
+    "menu": [
+        "name",
+        "age",
+        "color"
+    ],
+    "low": {
+        "name": "l",
+        "age": 18
+    },
+    "bulean": true,
+    "mulean": false
+}
